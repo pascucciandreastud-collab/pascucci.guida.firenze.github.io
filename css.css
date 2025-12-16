@@ -1,0 +1,80 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background-size: cover;     
+    min-height: 100vh;          
+}
+
+.logo{
+position: absolute;
+left: -50px;
+top: -10px;
+
+}
+
+.immagine{
+position: absolute;
+border-radius: 10px;
+left: 31.5%;
+top: 18%;
+}
+
+.titolo {
+    color: rgb(0, 0, 0);
+    padding: 20px;
+    position:absolute;
+    left: 4%;
+    text-align: left;
+}
+.intro {
+    font-size: 1.0em;
+    position:absolute;
+    left: 4%;
+    top: 5%;
+    padding: 20px;
+     text-align: left;
+}
+.pulsanti{
+  position: absolute;
+  left: 80%;
+  top: 4%;
+}
+main {
+    max-width: 900px;
+    margin: auto;
+    padding: 500px;
+}
+
+.tappa {
+    background: white;
+    padding: 15px;
+    margin: 15px 0;
+    border-left: 5px solid #8b4c39;
+    border-radius: 4px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.tappa h2 {
+    margin-top: 0;
+}
+
+a {
+ border: none;
+ background-color: #77777758;
+  color: rgb(0, 0, 0);
+  padding: 16px 32px;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 5px;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  transition-duration: 0.1s;
+  cursor: pointer;
+}
+
+a:hover {
+    background-color: transparent;
+     border: 2px solid #ad414a;
+  color: rgb(0, 0, 0);
+}
